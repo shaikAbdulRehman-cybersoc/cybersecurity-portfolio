@@ -155,7 +155,7 @@ Technical Tools & Platforms:
 (mailto:cybershaik66@gmail.com)
 
 🔗 LinkedIn
-www.linkedin.com/in/shaik-abdul-rehman-b2175b354
+www.linkedin.com/in/shaik-abdul-rehman-soc
 
 📄 Resume
 Available in this repository.
