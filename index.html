@@ -2,409 +2,1073 @@
 <html lang="en">
 
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-<title>S.AbdulRehman Cyber Portfolio</title>
-<link rel="icon" type="image/png" href="images/Jobstimulation/logo.png">
-<link rel="stylesheet" href="style.css"> 
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>
+    Shaik Abdul Rehman | Cybersecurity & IT Support
+  </title>
+
+  <meta name="description"
+        content="CompTIA Security+ and Microsoft Azure Fundamentals certified BCA Honours graduate with practical SOC investigation, cybersecurity and IT support skills.">
+
+  <link rel="icon"
+        href="images/Jobstimulation/logo.png">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+
 </head>
 
-<body>
+<body id="top">
 
-<canvas id="matrix"></canvas>
+<!-- NAVIGATION -->
 
-<header>
-  <div class="navbar">
-    <div class="logo">
+<header class="header">
+
+  <div class="container navbar">
+
+    <a href="#top" class="logo">
+
       <img src="images/Jobstimulation/logo.png"
-           style="width:38px; height:38px; vertical-align:middle; margin-right:8px; border-radius:6px;">ShaikCyber
-    </div>
-    <div class="menu-icon" onclick="toggleMenu()">☰</div>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Case Studies</a></li>
-      <li><a href="#internships">Internships</a></li>
-      <li><a href="#letsdefend">LetsDefend</a></li>
-      <li><a href="#ai">AI Security</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><a href="#certifications">Certifications</a></li>
-    </ul>
+           alt="ShaikCyber">
+
+      Shaik<span>Cyber</span>
+
+    </a>
+
+    <button class="menu-btn"
+            id="menu-btn"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="nav-links">
+      ☰
+    </button>
+
+    <nav id="nav-links">
+
+      <a href="#about">About</a>
+      <a href="#projects">Investigations</a>
+      <a href="#skills">Skills</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#letsdefend">SOC Labs</a>
+      <a href="#support">IT Support</a>
+      <a href="#contact">Contact</a>
+
+    </nav>
+
   </div>
+
 </header>
 
-<section class="hero">
-  <img src="profile.jpg" class="profile" alt="Shaik Abdul Rehman">
-  <h1>Shaik Abdul Rehman</h1>
-  <p class="trust-line">✔ Hands-on SOC Projects | ✔ Real Investigation Reports</p>
-  <h3 class="typing"></h3>
-  <p>Cybersecurity | SOC Analyst | AI Security</p>
-  <div class="buttons">
-    <a href="mailto:cybershaik66@gmail.com" class="btn">Email</a>
-    <a href="https://www.linkedin.com/in/shaik-abdul-rehman-soc" class="btn" target="_blank">LinkedIn</a>
-    <a href="myresume.pdf" class="btn" target="_blank">Resume</a>
-  </div>
-</section>
+<main>
 
-<section class="soc-dashboard">
-  <h2>⚡ SOC Analyst Overview</h2>
-  <div class="soc-cards">
-    <div class="soc-card">
-      <h3>🛡 Threat Detection</h3>
-      <p>Identifying suspicious activity using logs & intelligence tools.</p>
+<!-- HERO SECTION -->
+
+<section class="hero container">
+
+  <div class="hero-content">
+
+    <div class="availability">
+
+      <span class="status-dot"></span>
+
+      OPEN TO ENTRY-LEVEL OPPORTUNITIES
+
     </div>
-    <div class="soc-card">
-      <h3>🔍 OSINT Analysis</h3>
-      <p>Investigating domains, IPs, and threats using real-world tools.</p>
-    </div>
-    <div class="soc-card">
-      <h3>📊 Incident Response</h3>
-      <p>Analyzing alerts and generating SOC-style reports.</p>
-    </div>
-    <div class="soc-card">
-      <h3>⚙ Automation</h3>
-      <p>Building AI agents to automate SOC workflows.</p>
-    </div>
-  </div>
-</section>
 
-<section id="about">
-  <h2>About Me</h2>
-  <p>💥 From curiosity to capability — I don't just study cybersecurity, I practice it daily.</p>
-  <p>🎓 BCA Graduate targeting an L1 SOC Analyst role, passionate about AI-driven threat detection and real-world SOC operations.</p>
-  <p>🛡️ Hands-on with Microsoft Defender XDR, SIEM investigations, Malware Traffic Analysis, OSINT Intelligence, Phishing Analysis, and Web Attack Investigation — validated through LetsDefend SOC skill badges.</p>
-  <p>📋 Familiar with Saudi regulatory frameworks including SAMA CSF and NCA ECC — understanding how compliance requirements translate into real SOC operational controls.</p>
-  <p>🌍 Open to SOC Analyst roles and global opportunities in Saudi Arabia, UAE, and beyond.</p>
-</section>
+    <h1>
+      Shaik Abdul<br>
+      <span>Rehman</span>
+    </h1>
 
-<section id="skills">
-  <h2>Core Skills</h2>
-  <div class="skill">
-    <p>Threat Detection</p>
-    <div class="bar"><span style="width:85%"></span></div>
-  </div>
-  <div class="skill">
-    <p>SIEM Investigation</p>
-    <div class="bar"><span style="width:80%"></span></div>
-  </div>
-  <div class="skill">
-    <p>Microsoft Defender XDR</p>
-    <div class="bar"><span style="width:75%"></span></div>
-  </div>
-  <div class="skill">
-    <p>OSINT Intelligence</p>
-    <div class="bar"><span style="width:70%"></span></div>
-  </div>
-  <div class="skill">
-    <p>SAMA CSF / NCA ECC Awareness</p>
-    <div class="bar"><span style="width:60%"></span></div>
-  </div>
-</section>
+    <h2 class="role">
 
-<section id="skills-graph">
-  <h2>Cybersecurity Skill Intelligence</h2>
-  <canvas id="radarChart"></canvas>
-</section>
+      Security Operations | SOC Analyst L1 | IT Support
 
-<section id="projects">
-  <h2 class="section-title">🔍 Real-World Security Case Studies</h2>
-  <div class="grid">
+    </h2>
 
-    <div class="card">
-      <h3>AI Security SOC Assistant – Agentic AI</h3>
-      <p class="project-desc">Automated SOC workflow using AI multi-agent architecture to optimize threat detection and reduce response time.</p>
-      <p><strong>Problem:</strong> Manual SOC operations caused delays in alert triage and incident response, increasing attacker dwell time and mean time to respond (MTTR).</p>
-      <p><strong>Compliance Alignment:</strong> Designed in alignment with NCA ECC Incident Management controls and SAMA CSF requirements for continuous monitoring and rapid incident response.</p>
-      <p><strong>Detection Logic:</strong> AI agents handled both noisy exploit chains — such as mass failed login attempts and port scans — and subtle logic bypasses like slow lateral movement and low-frequency beaconing that single-rule SIEM alerts would miss.</p>
-      <p><strong>Automated Playbook:</strong></p>
-      <ul style="text-align:left; color:#00ff9f; font-size:14px;">
-        <li>🔴 Alert Triggered in SIEM</li>
-        <li>🤖 AI Triage Agent auto-scores severity</li>
-        <li>🔍 Log Correlation Engine cross-checks endpoint + network logs</li>
-        <li>⚡ If high severity → Auto-Escalate to L2 + create incident ticket</li>
-        <li>✅ If false positive → Auto-Close with documented reasoning</li>
-        <li>📊 MTTR tracked and logged per incident automatically</li>
-      </ul>
-      <p><strong>AI Risk & Governance Controls:</strong></p>
-      <ul style="text-align:left; color:#00ff9f; font-size:14px;">
-        <li>⚠️ Prompt Injection Defense: Input sanitization on all log data before AI processing</li>
-        <li>🔐 Least Agency Principle: Minimum required permissions only</li>
-        <li>⏱️ Just-In-Time (JIT) Access: Elevated permissions auto-revoked after task</li>
-        <li>👤 Human-in-the-Loop (HITL): Human approval required for critical actions</li>
-        <li>👁️ Agent Monitoring: Session frozen if unauthorized actions attempted</li>
-      </ul>
-      <p><strong>MTTR Impact:</strong> Reduced mean time to respond by ~60% — from ~45 minutes to under 18 minutes per alert.</p>
-      <p><strong>Business Impact:</strong> Reduces breach exposure window and supports SAMA CSF and NCA ECC compliance requirements.</p>
-      <p><strong>Tools:</strong> Python, AI Agents, Log Analysis, SIEM</p>
-      <a href="reports/AI_Security_Case_Study_Report.pdf" target="_blank">
-        <button class="view-btn">View Report</button>
+    <p>
+
+      CompTIA Security+ and Microsoft Azure Fundamentals
+      certified BCA (Honours) graduate with hands-on
+      training in security alert investigation,
+      log analysis, incident response and troubleshooting.
+
+    </p>
+
+    <div class="hero-buttons">
+
+      <a href="#projects" class="btn primary">
+        SOC Investigations ↓
       </a>
-    </div>
 
-    <div class="card">
-      <h3>OSINT Threat Investigation</h3>
-      <p class="project-desc">Real-world threat validation using OSINT tools and intelligence correlation to identify phishing infrastructure before it impacts users.</p>
-      <p><strong>Problem:</strong> Identifying active phishing infrastructure early — preventing credential theft, data loss, and unauthorized access.</p>
-      <p><strong>Compliance Alignment:</strong> Aligned with NCA ECC Threat Intelligence controls and SAMA CSF requirements for proactive threat identification.</p>
-      <p><strong>Detection Logic:</strong> Targeted both noisy indicators — newly registered domains with obvious phishing patterns — and subtle bypasses like aged domains recently weaponized. Identified 3 confirmed malicious IOCs linked to an active phishing campaign.</p>
-      <p><strong>Automated Playbook:</strong></p>
-      <ul style="text-align:left; color:#00ff9f; font-size:14px;">
-        <li>🚨 Suspicious URL or domain reported</li>
-        <li>🔍 Auto OSINT scan — VirusTotal + Urlscan.io + Whois</li>
-        <li>🔗 IOC Correlation across threat intel platforms</li>
-        <li>⚡ If malicious confirmed → Auto-block at firewall + DNS level</li>
-        <li>📝 Auto-generate incident report with evidence</li>
-        <li>📊 MTTR logged — from report to block in under 20 minutes</li>
-      </ul>
-      <p><strong>MTTR Impact:</strong> Reduced investigation and response time from hours to under 20 minutes.</p>
-      <p><strong>Business Impact:</strong> Prevented credential compromise and supports NCA ECC and SAMA CSF compliance requirements.</p>
-      <p><strong>Tools:</strong> VirusTotal, Urlscan.io, Whois, Threat Intelligence Platforms</p>
-      <a href="reports/OSINT_Case_Study__Report.pdf" target="_blank">
-        <button class="view-btn">View Report</button>
+      <a href="#support" class="btn secondary">
+        IT Support ↓
       </a>
+
+      <a href="myresume.pdf"
+         target="_blank"
+         rel="noopener"
+         class="btn secondary">
+        Resume ↗
+      </a>
+
+    </div>
+
+    <div class="social-links">
+
+      <a href="https://www.linkedin.com/in/shaik-abdul-rehman-soc"
+         target="_blank" rel="noopener">
+        LinkedIn ↗
+      </a>
+
+      <a href="https://github.com/shaikAbdulRehman-cybersoc"
+         target="_blank" rel="noopener">
+        GitHub ↗
+      </a>
+
+      <a href="mailto:cybershaik66@gmail.com">
+        Email ↗
+      </a>
+
     </div>
 
   </div>
-</section>
 
-<section id="dashboard">
-  <h2>🛠️ SOC Tools I Use</h2>
-  <div class="tools-grid">
-    <div class="tool-item">🔍 VirusTotal</div>
-    <div class="tool-item">🌐 Urlscan.io</div>
-    <div class="tool-item">📊 Microsoft Defender XDR</div>
-    <div class="tool-item">🛡️ SIEM (Splunk/ELK)</div>
-    <div class="tool-item">🕵️ OSINT Tools</div>
-    <div class="tool-item">🐍 Python</div>
-    <div class="tool-item">🐧 Linux</div>
-    <div class="tool-item">📡 Wireshark</div>
-    <div class="tool-item">🤖 AI Agents</div>
-    <div class="tool-item">☁️ Cloud Security</div>
-    <div class="tool-item">📋 SAMA CSF</div>
-    <div class="tool-item">📋 NCA ECC</div>
+  <div class="profile-wrapper">
+
+    <img src="profile.jpg"
+         class="profile"
+         alt="Shaik Abdul Rehman">
+
+    <div class="profile-caption">
+
+      ANDHRA PRADESH, INDIA
+
+    </div>
+
   </div>
+
 </section>
 
-<section id="internships">
-  <h2>Cybersecurity Job Simulations</h2>
-  <div class="grid">
-    <div class="card">
-      <img src="images/Jobstimulation/tata-iam.jpg" class="cert-img" alt="Tata IAM Simulation">
-      <h3>Tata IAM Simulation</h3>
-      <p class="project-desc">IAM Design & Access Control Analysis</p>
-      <a href="reports/TATA_IAM_Report.pdf" target="_blank" class="view-btn">View Report</a>
+<!-- PROFESSIONAL ACHIEVEMENTS -->
+
+<div class="stats-section">
+
+  <div class="container stats">
+
+    <div class="stat">
+      <h3>829/900</h3>
+      <p>CompTIA Security+</p>
     </div>
-    <div class="card">
-      <img src="images/Jobstimulation/deloitte-log.jpg" class="cert-img" alt="Deloitte Log Analyst Simulation">
-      <h3>Deloitte Log Analyst Simulation</h3>
-      <p class="project-desc">Log Analysis & Threat Detection</p>
-      <a href="reports/Deloitte_Incident_Report.pdf" target="_blank" class="view-btn">View Report</a>
+
+    <div class="stat">
+      <h3>AZ-900</h3>
+      <p>Microsoft Certified</p>
     </div>
-    <div class="card">
-      <img src="images/Jobstimulation/aig-shield.jpg" class="cert-img" alt="AIG Shield Cybersecurity Simulation">
-      <h3>AIG Shield Cybersecurity Simulation</h3>
-      <p class="project-desc">Vulnerability Response & Ransomware Recovery</p>
-      <a href="reports/AIG_Incident_Report.pdf" target="_blank" class="view-btn">View Report</a>
+
+    <div class="stat">
+      <h3>43</h3>
+      <p>LetsDefend Badges</p>
     </div>
-    <div class="card">
-      <img src="images/Jobstimulation/pwc-risk.png" class="cert-img" alt="PwC Cyber Security Consulting Simulation">
-      <h3>PwC Cyber Security Consulting Simulation</h3>
-      <p class="project-desc">Risk Assessment, SDLC Security & ITGC Controls Testing</p>
-      <a href="reports/PwC_ITGC_Controls_Testing_Report.pdf" target="_blank" class="view-btn">View Report</a>
+
+    <div class="stat">
+      <h3>4</h3>
+      <p>Job Simulations</p>
     </div>
+
+    <div class="stat">
+      <h3>SC-200</h3>
+      <p>Currently Preparing</p>
+    </div>
+
   </div>
-</section>
 
-<section id="certifications">
-  <h2>Additional Certifications</h2>
-  <div class="grid">
-    <div class="card">
-      <img src="images/Jobstimulation/security+.png" class="cert-img" alt="CompTIA Security+ SY0-701">
-      <p>CompTIA Security+ SY0-701</p>
-      <p class="badge-desc">Score: 829 | Certified June 2026 | Valid until June 2029</p>
-    </div>
-    <div class="card">
-      <img src="images/Jobstimulation/cofps.png" class="cert-img" alt="Certified Online Fraud Prevention Specialist">
-      <p>Certified Online Fraud Prevention Specialist (COFPS)</p>
-      <p class="badge-desc">Hack & Fix Academy | June 2026</p>
-    </div>
-    <div class="card">
-      <img src="./images/Jobstimulation/gemini-cert.jpg" class="cert-img" alt="Gemini University Student Certificate">
-      <p>Gemini University Student Certificate</p>
-    </div>
-    <div class="card">
-      <img src="./images/Jobstimulation/prompt-eng.jpg" class="cert-img" alt="Advance Prompt Engineering UpGrad">
-      <p>Advance Prompt Engineering – UpGrad</p>
-    </div>
-  </div>
-</section>
-
-<section id="letsdefend">
-  <h2>LetsDefend SOC Skill Badges</h2>
-  <div class="grid">
-
-    <!-- TOP 4 ACHIEVEMENT BADGES -->
-    <div class="card">
-      <img src="images/Jobstimulation/first-blood.png" class="cert-img">
-      <p>First Blood 🏆</p>
-      <p class="badge-desc">Closed my very first SOC alert — marking the beginning of real hands-on incident investigation</p>
-    </div>
-    
-    <!-- Incident Handler (Lion) -->
-<div class="card">  
- <img src="images/Jobstimulation/incident-handler2.png" class="cert-img">
- <p>Cyber Incident Handler </p>
-    <P class="badge-desc">Closed 10+ real SOC alerts</P>
 </div>
-    
-<!-- Incident Handler 2 (Panther) -->
 
- <div class="card">  
- <img src="images/Jobstimulation/handler.png" class="cert-img">
-  <p>Incident Handler Level 2 </p>
-        <P class="badge-desc">Closed 15+ real SOC alerts — triaged and resolved incidents end-to-end</P>
- </div>
-    
-        <div class="card">
-      <img src="images/Jobstimulation/hunter.png" class="cert-img">
-      <p>Hunter</p>
-      <p class="badge-desc">Closed 35+ alerts — proactive threat hunting across endpoint, network, and log sources</p>
-    </div>
+<!-- ABOUT ME -->
 
-        <div class="card">
-      <img src="images/Jobstimulation/incident-handler.png" class="cert-img">
-      <p>Cyber Incident Handler</p>
-          <p class="badge-desc">Handled advanced SOC scenarios — brute force, malware, and web attack investigations with full incident documentation</p>
-    </div>
+<section id="about" class="container section">
 
+  <div class="section-label">01 / ABOUT ME</div>
 
-    <!-- SIEM & LOG ANALYSIS -->
-    <div class="card">
-      <img src="images/Jobstimulation/siem101.png" class="cert-img">
-      <p>SIEM 101</p>
-      <p class="badge-desc">Log monitoring & SIEM alert analysis fundamentals</p>
-    </div>
+  <h2>My Professional Background</h2>
 
-    <div class="card">
-      <img src="images/Jobstimulation/log-analysis-sysmon.png" class="cert-img">
-      <p>Log Analysis With Sysmon</p>
-      <p class="badge-desc">Windows event log analysis using Sysmon</p>
-    </div>
+  <p class="description">
 
-    <!-- NETWORK ANALYSIS -->
-    <div class="card">
-      <img src="images/Jobstimulation/malware-traffic.png" class="cert-img">
-      <p>Malware Traffic Analysis</p>
-      <p class="badge-desc">Network traffic analysis & packet inspection</p>
-    </div>
+    I'm Shaik Abdul Rehman, a BCA (Honours) graduate
+    from Yogi Vemana University with a strong interest
+    in cybersecurity, security operations and IT infrastructure.
 
-    <div class="card">
-      <img src="images/Jobstimulation/pcap-analysis.png" class="cert-img">
-      <p>PCAP Analysis</p>
-      <p class="badge-desc">Network packet capture analysis using Wireshark</p>
-    </div>
+  </p>
+
+  <p class="description">
+
+    Through LetsDefend, I investigate simulated security
+    alerts, correlate events, analyze suspicious activity,
+    document findings and close alerts based on evidence.
+
+  </p>
+
+  <p class="description">
+
+    I am currently preparing for Microsoft SC-200
+    while developing my practical skills in Microsoft
+    Sentinel, Microsoft Defender XDR, KQL and
+    security incident investigation.
+
+  </p>
+
+  <p class="description">
+
+    My additional interests include Windows troubleshooting,
+    networking, cloud security and AI-assisted
+    security automation.
+
+  </p>
+
+  <div class="grid four">
 
     <div class="card">
-      <img src="images/Jobstimulation/networkcable.png" class="cert-img">
-      <p>Network Cable</p>
-      <p class="badge-desc">Networking fundamentals & connectivity concepts</p>
-    </div>
-
-    <!-- THREAT INTELLIGENCE -->
-    <div class="card">
-      <img src="images/Jobstimulation/virustotal.png" class="cert-img">
-      <p>VirusTotal Analyst</p>
-      <p class="badge-desc">Threat intelligence & file/URL analysis</p>
+      <div class="card-number">01</div>
+      <h3>Threat Detection</h3>
+      <p>Identifying suspicious activity through security logs.</p>
     </div>
 
     <div class="card">
-      <img src="images/Jobstimulation/threat-intel-feeds.png" class="cert-img">
-      <p>Threat Intelligence Feeds and Platforms</p>
-      <p class="badge-desc">Leveraging threat intel feeds & platforms for proactive defense</p>
-    </div>
-
-    <!-- MALWARE & DETECTION -->
-    <div class="card">
-      <img src="images/Jobstimulation/MalwareAnalyzer.png" class="cert-img">
-      <p>Malware Analyzer</p>
-      <p class="badge-desc">Malware behavior analysis & threat identification</p>
+      <div class="card-number">02</div>
+      <h3>Alert Triage</h3>
+      <p>Validating security alerts and correlating evidence.</p>
     </div>
 
     <div class="card">
-      <img src="images/Jobstimulation/detector.png" class="cert-img">
-      <p>Detector</p>
-      <p class="badge-desc">Alert investigation & IOC detection across endpoint and network logs</p>
-    </div>
-
-    <!-- WEB & AUTH ATTACKS -->
-    <div class="card">
-      <img src="images/Jobstimulation/web-attack.png" class="cert-img">
-      <p>Web Attack Investigation</p>
-      <p class="badge-desc">Web attack detection & investigation (XSS, SQLi)</p>
+      <div class="card-number">03</div>
+      <h3>Incident Response</h3>
+      <p>Documenting findings and recommending response actions.</p>
     </div>
 
     <div class="card">
-      <img src="images/Jobstimulation/jwtattack.png" class="cert-img">
-      <p>JWT Attacks and Detection</p>
-      <p class="badge-desc">JWT token exploitation & authentication attack detection</p>
-    </div>
-
-    <div class="card">
-      <img src="images/Jobstimulation/bruteforce.png" class="cert-img">
-      <p>Brute Force Investigation</p>
-      <p class="badge-desc">Brute-force attack detection & authentication analysis</p>
-    </div>
-
-    <!-- INCIDENT RESPONSE -->
-    <div class="card">
-      <img src="images/Jobstimulation/phishing.png" class="cert-img">
-      <p>Phishing Analysis</p>
-      <p class="badge-desc">Email threat detection & phishing analysis</p>
+      <div class="card-number">04</div>
+      <h3>IT Support</h3>
+      <p>Windows, network and account troubleshooting.</p>
     </div>
 
   </div>
+
 </section>
 
-<section id="ai">
-  <h2>AI Security Certifications</h2>
-  <div class="grid">
-    <div class="card">IBM Cybersecurity + Generative AI</div>
-    <div class="card">Understanding Agentic AI</div>
-    <div class="card">Google Generative AI</div>
-    <div class="card">Google Vertex AI</div>
-    <div class="card">Microsoft AI Security Fundamentals</div>
-    <div class="card">Microsoft AI Security Controls</div>
-    <div class="card">Kaggle × Google AI Agent Intensive</div>
+<!-- PROJECTS -->
+
+<section id="projects" class="container section">
+
+  <div class="section-label">02 / FEATURED WORK</div>
+
+  <h2>Security Investigations & Projects</h2>
+
+  <div class="grid two">
+
+    <!-- AI SECURITY PROJECT -->
+
+    <article class="card project-card">
+
+      <div class="project-tag">
+        AI SECURITY · AUTOMATION
+      </div>
+
+      <h3>Multi-Agent AI Security Assistant</h3>
+
+      <p>
+
+        Developed a multi-agent security assistant
+        using Python and Google ADK to automate
+        security log analysis and incident reporting.
+
+      </p>
+
+      <h4>Technical Workflow</h4>
+
+      <ul>
+
+        <li>Parse raw security logs.</li>
+
+        <li>Extract suspicious IP addresses and events.</li>
+
+        <li>Detect repeated authentication failures.</li>
+
+        <li>Analyze potential threats using AI agents.</li>
+
+        <li>Generate structured SOC incident reports.</li>
+
+      </ul>
+
+      <div class="result-box">
+
+        <strong>Investigation Outcome</strong>
+
+        <p>
+
+          Demonstrated automated detection and reporting
+          of a potential brute-force attack using
+          simulated security logs.
+
+        </p>
+
+      </div>
+
+      <div class="tags">
+
+        <span>Python</span>
+        <span>Google ADK</span>
+        <span>AI Agents</span>
+        <span>Log Analysis</span>
+
+      </div>
+
+      <div class="project-links">
+
+        <a href="reports/AI_Security_Case_Study_Report.pdf"
+           target="_blank" rel="noopener">
+          View Report ↗
+        </a>
+
+        <a href="https://www.kaggle.com/code/shaikcyber66/capstone-ai-security-assistant-agent/notebook"
+           target="_blank" rel="noopener">
+          Kaggle Notebook ↗
+        </a>
+
+      </div>
+
+    </article>
+
+    <!-- OSINT PROJECT -->
+
+    <article class="card project-card">
+
+      <div class="project-tag">
+        OSINT · THREAT INTELLIGENCE
+      </div>
+
+      <h3>Suspicious URL Investigation</h3>
+
+      <p>
+
+        Investigated a suspicious URL using multiple
+        open-source intelligence platforms to assess
+        whether the detection required further action.
+
+      </p>
+
+      <h4>Investigation Workflow</h4>
+
+      <ul>
+
+        <li>Reviewed VirusTotal detection results.</li>
+
+        <li>Examined URLScan findings and limitations.</li>
+
+        <li>Reviewed domain registration information.</li>
+
+        <li>Correlated intelligence across multiple sources.</li>
+
+        <li>Documented the investigation decision.</li>
+
+      </ul>
+
+      <div class="result-box">
+
+        <strong>Investigation Outcome</strong>
+
+        <p>
+
+          One of 95 engines flagged the URL.
+          The available evidence suggested a possible
+          false positive, with insufficient evidence
+          to recommend blocking.
+
+        </p>
+
+      </div>
+
+      <div class="tags">
+
+        <span>VirusTotal</span>
+        <span>URLScan</span>
+        <span>WHOIS</span>
+        <span>OSINT</span>
+
+      </div>
+
+      <div class="project-links">
+
+        <a href="reports/OSINT_Case_Study__Report.pdf"
+           target="_blank" rel="noopener">
+          View Report ↗
+        </a>
+
+        <a href="images/Jobstimulation/osint-virustotal.png"
+           target="_blank" rel="noopener">
+          View Evidence ↗
+        </a>
+
+      </div>
+
+    </article>
+
   </div>
+
 </section>
 
-<section class="cta">
-  <h2>🚀 Ready to Contribute as a SOC Analyst</h2>
-  <p>Actively seeking SOC Analyst opportunities in Saudi Arabia and UAE</p>
-</section>
+<!-- TECHNICAL SKILLS -->
 
-<section id="contact">
-  <div class="contact-box">
-    <p>📧 Email: cybershaik66@gmail.com</p>
-    <p>🔗 LinkedIn: linkedin.com/in/shaik-abdul-rehman-soc</p>
-    <p>📍 Location: India (Open to Immediately Relocate – Hyderabad, Bengaluru, chennai & Saudi Arabia / UAE)</p>
-    <p>🟢 Open to SOC Analyst / Cybersecurity Opportunities</p>
+<section id="skills" class="container section">
+
+  <div class="section-label">03 / TECHNICAL CAPABILITIES</div>
+
+  <h2>Technical Skills</h2>
+
+  <div class="grid two">
+
+    <div class="card">
+
+      <h3>SIEM & Security Monitoring</h3>
+
+      <div class="tags">
+
+        <span>Microsoft Sentinel</span>
+        <span>Splunk</span>
+        <span>Google SecOps</span>
+        <span>Microsoft Defender XDR</span>
+        <span>KQL</span>
+        <span>SIEM Alert Analysis</span>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Threat Investigation</h3>
+
+      <div class="tags">
+
+        <span>Phishing Analysis</span>
+        <span>Malware Traffic Analysis</span>
+        <span>IOC Analysis</span>
+        <span>OSINT</span>
+        <span>Alert Triage</span>
+        <span>Incident Documentation</span>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Networking & Operating Systems</h3>
+
+      <div class="tags">
+
+        <span>TCP/IP</span>
+        <span>DNS</span>
+        <span>DHCP</span>
+        <span>Wireshark</span>
+        <span>Windows</span>
+        <span>Linux</span>
+        <span>Sysmon</span>
+        <span>Windows Event Logs</span>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Automation & Cloud</h3>
+
+      <div class="tags">
+
+        <span>Python</span>
+        <span>PowerShell Fundamentals</span>
+        <span>Bash</span>
+        <span>Microsoft Azure</span>
+        <span>AI Agents</span>
+        <span>Google ADK</span>
+        <span>GitHub</span>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Threat Intelligence & Forensics</h3>
+
+      <div class="tags">
+
+        <span>VirusTotal</span>
+        <span>URLScan.io</span>
+        <span>WHOIS</span>
+        <span>PCAP Analysis</span>
+        <span>USB Forensics</span>
+        <span>NTFS Forensics</span>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Framework Awareness</h3>
+
+      <div class="tags">
+
+        <span>MITRE ATT&CK</span>
+        <span>Incident Response Lifecycle</span>
+        <span>SAMA CSF</span>
+        <span>NCA ECC</span>
+        <span>IAM</span>
+
+      </div>
+
+    </div>
+
   </div>
+
 </section>
 
-<footer>
-  <div class="terminal"></div>
-  <p class="copy">© 2026 Shaik Cyber Portfolio</p>
+<!-- PROFESSIONAL CERTIFICATIONS -->
+
+<section id="certifications" class="container section">
+
+  <div class="section-label">04 / CREDENTIALS</div>
+
+  <h2>Professional Certifications</h2>
+
+  <div class="grid two">
+
+    <!-- SECURITY PLUS -->
+
+    <div class="card certification">
+
+      <div class="cert-status">CERTIFIED</div>
+
+      <img src="images/Jobstimulation/security+.png"
+           class="cert-img"
+           loading="lazy"
+           alt="CompTIA Security Plus">
+
+      <h3>CompTIA Security+ (SY0-701)</h3>
+
+      <div class="score">829 / 900</div>
+
+      <p>June 2026 – June 2029</p>
+
+      <a href="images/Jobstimulation/security+.png"
+         target="_blank" rel="noopener">
+        View Certificate ↗
+      </a>
+
+    </div>
+
+    <!-- AZURE -->
+
+    <div class="card certification">
+
+      <div class="cert-status">CERTIFIED</div>
+
+      <img src="images/Jobstimulation/azure.png"
+           class="cert-img"
+           loading="lazy"
+           alt="Microsoft Azure Fundamentals">
+
+      <h3>Microsoft Azure Fundamentals</h3>
+
+      <div class="score">AZ-900</div>
+
+      <p>Microsoft Certified · 2026</p>
+
+      <a href="images/Jobstimulation/azure.png"
+         target="_blank" rel="noopener">
+        View Certificate ↗
+      </a>
+
+    </div>
+
+    <!-- CYBERWARFARE LABS -->
+
+    <div class="card certification">
+
+      <div class="cert-status">CERTIFIED</div>
+
+      <img src="images/Jobstimulation/cloud-security.png"
+           class="cert-img"
+           loading="lazy"
+           alt="Certified Cloud Security Fundamentals">
+
+      <h3>Certified Cloud Security Fundamentals</h3>
+
+      <div class="score">CSF</div>
+
+      <p>CyberWarfare Labs · November 2026</p>
+
+      <a href="images/Jobstimulation/cloud-security.png"
+         target="_blank" rel="noopener">
+        View Certificate ↗
+      </a>
+
+    </div>
+
+    <!-- SC-200 -->
+
+    <div class="card certification">
+
+      <div class="cert-status progress">
+        IN PROGRESS
+      </div>
+
+      <div class="exam-icon">SC-200</div>
+
+      <h3>Microsoft Security Operations Analyst</h3>
+
+      <p>Currently preparing for certification.</p>
+
+      <div class="tags">
+
+        <span>Microsoft Sentinel</span>
+        <span>Defender XDR</span>
+        <span>KQL</span>
+        <span>Threat Hunting</span>
+        <span>Incident Response</span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ADDITIONAL CERTIFICATES -->
+
+  <details>
+
+    <summary>Additional Certifications & Training</summary>
+
+    <div class="grid three">
+
+      <div class="card">
+
+        <img src="images/Jobstimulation/ISC2CC-1.png"
+             class="cert-img"
+             loading="lazy"
+             alt="ISC2 Security Principles">
+
+        <h3>ISC2 CC Domain 1</h3>
+
+        <p>Security Principles — Course Completion</p>
+
+        <a href="images/Jobstimulation/ISC2CC-1.png"
+           target="_blank" rel="noopener">
+          View Certificate ↗
+        </a>
+
+      </div>
+
+      <div class="card">
+
+        <img src="images/Jobstimulation/cofps.png"
+             class="cert-img"
+             loading="lazy"
+             alt="COFPS">
+
+        <h3>Online Fraud Prevention Specialist</h3>
+
+        <p>Hack & Fix Academy</p>
+
+        <a href="images/Jobstimulation/cofps.png"
+           target="_blank" rel="noopener">
+          View Certificate ↗
+        </a>
+
+      </div>
+
+      <div class="card">
+
+        <img src="images/Jobstimulation/gemini-cert.jpg"
+             class="cert-img"
+             loading="lazy"
+             alt="Gemini University">
+
+        <h3>Gemini University</h3>
+
+        <a href="images/Jobstimulation/gemini-cert.jpg"
+           target="_blank" rel="noopener">
+          View Certificate ↗
+        </a>
+
+      </div>
+
+      <div class="card">
+
+        <img src="images/Jobstimulation/prompt-eng.jpg"
+             class="cert-img"
+             loading="lazy"
+             alt="Prompt Engineering">
+
+        <h3>Advanced Prompt Engineering</h3>
+
+        <a href="images/Jobstimulation/prompt-eng.jpg"
+           target="_blank" rel="noopener">
+          View Certificate ↗
+        </a>
+
+      </div>
+
+    </div>
+
+    <h3 class="subheading">AI Security Training</h3>
+
+    <div class="tags">
+
+      <span>IBM Cybersecurity with Generative AI</span>
+      <span>Understanding Agentic AI</span>
+      <span>Google Generative AI</span>
+      <span>Google Vertex AI</span>
+      <span>Microsoft AI Security Fundamentals</span>
+      <span>Microsoft AI Security Controls</span>
+      <span>Kaggle × Google AI Agents Intensive</span>
+
+    </div>
+
+  </details>
+
+</section>
+
+<!-- LETSDEFEND BADGES -->
+
+<section id="letsdefend" class="container section">
+
+  <div class="section-label">05 / PRACTICAL SOC TRAINING</div>
+
+  <h2>LetsDefend SOC Skill Badges</h2>
+
+  <p class="description">
+
+    Hands-on training through simulated security incidents,
+    alert investigation, log correlation, threat validation
+    and incident documentation.
+
+  </p>
+
+  <div class="badge-summary">
+
+    <strong id="badge-count">43</strong>
+
+    <span>Skill Badges Earned</span>
+
+  </div>
+
+  <h3 class="subheading">Featured Investigation Skills</h3>
+
+  <div id="featured-badges" class="grid three"></div>
+
+  <details>
+
+    <summary>SOC & SIEM Operations</summary>
+
+    <div id="soc-badges" class="grid three"></div>
+
+  </details>
+
+  <details>
+
+    <summary>IT Support & Networking</summary>
+
+    <div id="network-badges" class="grid three"></div>
+
+  </details>
+
+  <details>
+
+    <summary>Threat Intelligence & Digital Forensics</summary>
+
+    <div id="threat-badges" class="grid three"></div>
+
+  </details>
+
+  <details>
+
+    <summary>Web Security & Authentication</summary>
+
+    <div id="web-badges" class="grid three"></div>
+
+  </details>
+
+</section>
+
+<!-- JOB SIMULATIONS -->
+
+<section id="simulations" class="container section">
+
+  <div class="section-label">06 / INDUSTRY SIMULATIONS</div>
+
+  <h2>Cybersecurity Job Simulations</h2>
+
+  <div class="grid two">
+
+    <div class="card">
+
+      <img src="images/Jobstimulation/tata-iam.jpg"
+           class="cert-img"
+           loading="lazy"
+           alt="Tata IAM">
+
+      <h3>Tata IAM Simulation</h3>
+
+      <p>
+        Identity and access management design,
+        access control analysis and IAM readiness.
+      </p>
+
+      <a href="reports/TATA_IAM_Report.pdf"
+         target="_blank" rel="noopener">
+        View Report ↗
+      </a>
+
+    </div>
+
+    <div class="card">
+
+      <img src="images/Jobstimulation/deloitte-log.jpg"
+           class="cert-img"
+           loading="lazy"
+           alt="Deloitte Cybersecurity">
+
+      <h3>Deloitte Cybersecurity Simulation</h3>
+
+      <p>
+        Web log analysis and suspicious
+        user activity investigation.
+      </p>
+
+      <a href="reports/Deloitte_Incident_Report.pdf"
+         target="_blank" rel="noopener">
+        View Report ↗
+      </a>
+
+    </div>
+
+    <div class="card">
+
+      <img src="images/Jobstimulation/aig-shield.jpg"
+           class="cert-img"
+           loading="lazy"
+           alt="AIG Shield">
+
+      <h3>AIG Shield Cybersecurity Simulation</h3>
+
+      <p>
+        Log4j vulnerability response and
+        ransomware recovery.
+      </p>
+
+      <a href="reports/AIG_Incident_Response_Report.pdf"
+         target="_blank" rel="noopener">
+        View Report ↗
+      </a>
+
+    </div>
+
+    <div class="card">
+
+      <img src="images/Jobstimulation/pwc-risk.png"
+           class="cert-img"
+           loading="lazy"
+           alt="PwC Cybersecurity">
+
+      <h3>PwC Cybersecurity Consulting</h3>
+
+      <p>
+        Risk assessment, SDLC security
+        and IT general controls testing.
+      </p>
+
+      <a href="reports/PwC_ITGC_Controls_Testing_Report.pdf"
+         target="_blank" rel="noopener">
+        View Report ↗
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- IT SUPPORT -->
+
+<section id="support" class="container section">
+
+  <div class="section-label">07 / SERVICE DESK</div>
+
+  <h2>IT Support & Troubleshooting</h2>
+
+  <p class="description">
+
+    Sample service desk scenarios demonstrating
+    how I would investigate technical issues,
+    communicate with users and document resolutions.
+
+  </p>
+
+  <div class="tags">
+
+    <span>Windows Troubleshooting</span>
+    <span>TCP/IP</span>
+    <span>DNS</span>
+    <span>DHCP</span>
+    <span>Account Access</span>
+    <span>PowerShell Basics</span>
+    <span>Ticket Documentation</span>
+    <span>Escalation</span>
+
+  </div>
+
+  <div class="grid two">
+
+    <div class="card">
+
+      <div class="project-tag">SAMPLE TICKET 01</div>
+
+      <h3>Network Connectivity Issue</h3>
+
+      <p>
+        A user connects to Wi-Fi but cannot access websites.
+      </p>
+
+      <ul>
+
+        <li>Identify the scope of the issue.</li>
+        <li>Check IP address and gateway configuration.</li>
+        <li>Validate DNS resolution.</li>
+        <li>Review connectivity test results.</li>
+        <li>Escalate network-wide failures.</li>
+        <li>Confirm resolution with the user.</li>
+
+      </ul>
+
+      <div class="result-box">
+
+        <strong>Tools & Commands</strong>
+
+        <p>ipconfig /all · ping · nslookup</p>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <div class="project-tag">SAMPLE TICKET 02</div>
+
+      <h3>Repeated Account Lockout</h3>
+
+      <p>
+        A user experiences frequent account
+        lockouts after a password change.
+      </p>
+
+      <ul>
+
+        <li>Verify the user's identity.</li>
+        <li>Review available lockout information.</li>
+        <li>Identify outdated saved credentials.</li>
+        <li>Check for unfamiliar sign-in activity.</li>
+        <li>Escalate suspicious activity to security.</li>
+        <li>Document findings and confirm access.</li>
+
+      </ul>
+
+      <div class="result-box">
+
+        <strong>Support Focus</strong>
+
+        <p>Identity verification · Account security · Escalation</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- CONTACT -->
+
+<footer id="contact">
+
+  <div class="container">
+
+    <div class="section-label">08 / CONTACT</div>
+
+    <h2>Let's Connect</h2>
+
+    <p>
+
+      Actively exploring entry-level SOC Analyst,
+      Cybersecurity Analyst, IT Support Engineer
+      and Service Desk Analyst opportunities.
+
+    </p>
+
+    <p>
+
+      Based in India · Open to relocation within India,
+      Saudi Arabia and the UAE.
+
+    </p>
+
+    <a href="mailto:cybershaik66@gmail.com"
+       class="email-link">
+      cybershaik66@gmail.com ↗
+    </a>
+
+    <div class="social-links">
+
+      <a href="https://www.linkedin.com/in/shaik-abdul-rehman-soc"
+         target="_blank" rel="noopener">
+        LinkedIn ↗
+      </a>
+
+      <a href="https://github.com/shaikAbdulRehman-cybersoc"
+         target="_blank" rel="noopener">
+        GitHub ↗
+      </a>
+
+      <a href="myresume.pdf"
+         target="_blank" rel="noopener">
+        Resume ↗
+      </a>
+
+      <a href="#top">Back to Top ↑</a>
+
+    </div>
+
+    <div class="copyright">
+
+      © <span id="year">2026</span>
+      Shaik Abdul Rehman. All rights reserved.
+
+    </div>
+
+  </div>
+
 </footer>
 
-<script src="script.js"></script>
-
-<script>
-function toggleMenu() {
-  document.getElementById("nav-links").classList.toggle("active");
-}
-</script>
-
 </body>
+
 </html>
